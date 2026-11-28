@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Style Spy",
+  "version": "1.0.0",
+  "description": "Inspect a website's colours and typography, save design kits, and export CSS variables.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_title": "Style Spy",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 390px; min-height: 540px; background: #f5f6fb;
+  color: #20243a; font: 14px/1.45 Arial, sans-serif;
+}
+.app { padding: 18px; }
+.top { display:flex; align-items:center; gap:11px; margin-bottom:17px; }
+.logo { width:40px; height:40px; display:grid; place-items:center; border-radius:12px;
+  background:linear-gradient(135deg,#6d55dc,#a35de0); color:white; font-size:22px; font-weight:800; }
+h1 { margin:0; font-size:20px; } .top p { margin:1px 0 0; color:#777d91; font-size:12px; }
+.tag { margin-left:auto; background:#e7e3ff; color:#5e49bd; padding:4px 8px; border-radius:20px; font-size:10px; font-weight:bold; }
+button { border:0; cursor:pointer; border-radius:9px; font-weight:700; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+.primary { width:100%; padding:12px; color:white; background:#6754d8; font-size:14px; }
+.secondary { padding:9px 12px; color:#5545b4; background:#e9e6ff; }
+.status { min-height:18px; margin:9px 1px 14px; color:#777d91; font-size:12px; }
+section { background:white; border:1px solid #e9eaf1; border-radius:12px; padding:12px; margin:11px 0; }
+.section-head { display:flex; align-items:center; justify-content:space-between; }
+h2 { margin:0 0 10px; font-size:14px; }
+.section-head span { color:#8b90a2; font-size:11px; }
+.swatches { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+.swatch { min-width:0; text-align:center; cursor:pointer; }
+.chip { height:37px; border-radius:8px; border:1px solid #ddd; }
+.swatch small { display:block; margin-top:4px; font-size:9px; color:#62677a; }
+.font-list { display:grid; gap:7px; }
+.font-item { padding:8px; background:#f7f7fb; border-radius:8px; cursor:pointer; }
+.font-item strong { display:block; font-size:13px; }
+.font-item small { color:#777d91; font-size:10px; }
+.empty { color:#999eae; font-size:12px; }
+.save-row { display:flex; gap:7px; }
+input { flex:1; min-width:0; border:1px solid #dedfea; border-radius:8px; padding:9px; outline:none; }
+input:focus { border-color:#8675e8; }
+.saved-list { display:grid; gap:6px; margin-top:9px; }
+.saved-item { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:7px 8px; background:#f7f7fb; border-radius:8px; font-size:11px; }
+.saved-item button { padding:5px 7px; font-size:10px; background:#e9e6ff; color:#5545b4; }
+footer { margin-top:13px; }
+footer > button { width:100%; }
+footer p { text-align:center; color:#999eae; font-size:10px; margin:9px 0 0; }

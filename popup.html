@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Spy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">S</div>
+      <div><h1>Style Spy</h1><p>Website design inspector</p></div>
+      <span class="tag">LOCAL</span>
+    </header>
+
+    <button id="scanBtn" class="primary">Scan current website</button>
+    <p id="status" class="status">Open a normal website, then scan it.</p>
+
+    <section>
+      <div class="section-head"><h2>Main colours</h2><span id="colourCount">0 found</span></div>
+      <div id="colours" class="swatches empty">Your colour palette will appear here.</div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Typography</h2><span id="fontCount">0 found</span></div>
+      <div id="fonts" class="font-list empty">Your website fonts will appear here.</div>
+    </section>
+
+    <section>
+      <h2>Save this design kit</h2>
+      <div class="save-row">
+        <input id="kitName" type="text" placeholder="e.g. Portfolio inspiration">
+        <button id="saveBtn" class="secondary" disabled>Save</button>
+      </div>
+      <div id="savedKits" class="saved-list"></div>
+    </section>
+
+    <footer>
+      <button id="exportBtn" class="secondary" disabled>Export CSS variables</button>
+      <p>Scans happen in your browser. Nothing is uploaded.</p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
